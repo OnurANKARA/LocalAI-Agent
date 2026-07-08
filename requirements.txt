@@ -1,0 +1,18 @@
+# Intel OpenVINO ve Optimum-Intel ile Causal LM çalıştırmak için gerekli kütüphaneler
+optimum[openvino]>=1.20.0
+transformers>=4.45.0
+torch>=2.2.0
+sentencepiece
+protobuf
+accelerate
+
+# Sesli İletişim (STT ve TTS) için gerekli kütüphaneler
+faster-whisper>=1.0.0
+pyttsx3>=2.90
+sounddevice>=0.4.6
+numpy>=1.22.0
+
+# Sistem İzleme (Faz 3) için gerekli kütüphaneler
+psutil>=5.9.0
+
+
